@@ -86,3 +86,10 @@ curl -X POST http://localhost:3000/register"
 ## Author
 
 - Chebrolu Bala Sai Srikanth
+
+## Images
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
